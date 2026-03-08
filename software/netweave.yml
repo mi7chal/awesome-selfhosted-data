@@ -1,0 +1,14 @@
+name: NetWeave
+website_url: https://github.com/mi7chal/netweave
+source_code_url: "https://gitlab.com/awesome/software"
+description: Lightweight, modern IPAM & HomeLab dashboard.
+licenses:
+  - Apache-2.0
+platforms:
+  - Rust
+  - Plpgsql
+  - Docker
+  - Nodejs
+tags:
+  - Personal Dashboards
+  - Network Utilities
